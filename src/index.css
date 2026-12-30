@@ -1,0 +1,97 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --hoot-navy: #0B1F3A;
+    --hoot-navy-hover: #132C4E;
+    --hoot-coral: #FF4C46;
+    --hoot-coral-hover: #E63B35;
+    --hoot-blue: #1764E8;
+    --hoot-canvas: #F6F8FA;
+    --hoot-surface: #FFFFFF;
+    --hoot-surface-subtle: #F0F3F7;
+    --hoot-border: #E2E7EE;
+    --hoot-text: #111E33;
+    --hoot-text-muted: #5A6B82;
+  }
+
+  .dark {
+    --hoot-navy: #07101E;
+    --hoot-navy-hover: #102036;
+    --hoot-coral: #FF5A54;
+    --hoot-coral-hover: #FF423B;
+    --hoot-blue: #4D8EFF;
+    --hoot-canvas: #0B1424;
+    --hoot-surface: #111E33;
+    --hoot-surface-subtle: #182942;
+    --hoot-border: #233654;
+    --hoot-text: #EDF2F7;
+    --hoot-text-muted: #93A4BD;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: "Plus Jakarta Sans", "DM Sans", system-ui, sans-serif;
+  }
+
+  .font-mono-num {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Clean slim scrollbars matching Hootsuite workspace */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.28);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 116, 139, 0.48);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  aside,
+  header,
+  .no-print {
+    display: none !important;
+  }
+  main {
+    overflow: visible !important;
+    padding: 0 !important;
+  }
+}

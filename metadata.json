@@ -1,0 +1,6 @@
+{
+  "name": "Hootsuite",
+  "description": "All-in-one social media management dashboard with scheduling planner, unified inbox, real-time streams, analytics, social listening, content library, and team approvals — unlocked with zero subscription limits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
